@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi Primera Comunión · Juan Manuel</title>
+<meta name="claude:search" content="Invitación digital de Primera Comunión con foto de portada, frase religiosa y datos de los papás. Tiene música de fondo, cuenta regresiva, ubicación de la ceremonia y la recepción con botón de mapa, y confirmación de asistencia por WhatsApp. Estilo acuarela en azul cielo, blanco y dorado con cruz, cáliz y paloma.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f8fd;--ink:#2b4a6b;--soft:#5d7a98;--sky:#9cc3e4;--deep:#3d6f9e;--gold:#b8955a;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#dfeaf5;color:var(--ink);font:17px/1.6 "Cormorant Garamond",Georgia,serif;overflow-x:clip}
+main{max-width:480px;margin:0 auto;background:radial-gradient(120% 40% at 0% 30%,#dcebf8 0,#0000 60%),radial-gradient(120% 40% at 100% 70%,#e2eef9 0,#0000 60%),var(--bg);box-shadow:0 0 40px #2b4a6b22;overflow:hidden}
+h1,h2,.script{font-family:"Great Vibes",cursive;font-weight:400;line-height:1.05;margin:0}
+.sans{font-family:Montserrat,system-ui,sans-serif}
+section{padding:56px 28px;text-align:center;position:relative}
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s ease}.rv.on{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 26px;border-radius:999px;border:0;background:var(--deep);color:#fff;font:600 14px/1.2 Montserrat,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 6px 18px #3d6f9e40}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.orn{width:54px;margin:0 auto 10px;display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<main>
+
+<style>
+.hero{height:100svh;min-height:600px;padding:0;background:url(2.jpg) center 20%/cover;display:flex;flex-direction:column;justify-content:flex-end}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 45%,#f3f8fdcc 72%,#f3f8fd 100%)}
+.hero .t{position:relative;z-index:1;padding:0 20px 46px}
+.hero .sup{font-size:46px;color:var(--deep)}
+.hero .nom{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:50px;letter-spacing:.02em;line-height:1;margin-top:6px;color:var(--ink)}
+.hero .baja{font:500 12px Montserrat,sans-serif;color:var(--soft);margin-top:18px}
+</style>
+<section class="hero">
+  <div class="t">
+    <h1 class="sup">Mi Primera Comunión</h1>
+    <div class="nom">Juan Manuel</div>
+    <div class="baja">Desliza hacia abajo ↓</div>
+  </div>
+</section>
+
+<style>
+.frase img.caliz{width:78%;max-width:320px;margin:0 auto 6px;display:block}
+.frase blockquote{margin:0 auto;font-style:italic;font-size:23px;line-height:1.45;max-width:24ch;color:var(--deep)}
+.papas{margin-top:46px}
+.papas p{margin:0 auto;max-width:30ch;font-size:19px}
+.papas .nombres{font-family:"Great Vibes",cursive;font-size:38px;color:var(--gold);margin:14px 0 18px;line-height:1.2}
+</style>
+<section class="frase">
+  <img class="caliz rv" src="caliz.webp" alt="Cáliz con hostia rodeado de hojas">
+  <blockquote class="rv">“Señor, tú eres el pan de vida; hoy te recibo en mi corazón con fe, amor y alegría.”</blockquote>
+  <div class="papas rv">
+    <img class="orn" src="cruz.webp" alt="">
+    <p>Con la bendición de Dios y el amor de mis papás:</p>
+    <div class="nombres">Francia Susana<br>y Hector Leonardo</div>
+    <p>Tenemos el honor de invitarte a celebrar el día en que recibiré el sacramento de mi Primera Comunión.</p>
+  </div>
+</section>
+
+<style>
+.musica{padding-top:20px}
+.musica .tarj{background:#ffffffd9;border-radius:24px;padding:26px 20px;box-shadow:0 10px 30px #2b4a6b14}
+.musica p{margin:0 0 14px;font-size:19px}
+#flot{position:fixed;right:max(16px,calc(50% - 224px));bottom:18px;z-index:10;width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:var(--deep);box-shadow:0 6px 20px #2b4a6b33;cursor:pointer;display:grid;place-items:center;font-size:22px}
+#flot.on{animation:gira 6s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+</style>
+<section class="musica">
+  <div class="tarj rv">
+    <p>Acompaña esta invitación con música</p>
+    <button class="btn" id="tocar">♪ Toca aquí para escuchar</button>
+  </div>
+</section>
+<button id="flot" aria-label="Activar o pausar música">♪</button>
+
+<style>
+.cuenta h2{font-size:40px;color:var(--deep);max-width:13ch;margin:0 auto 26px}
+.liston{position:relative;width:100%;max-width:340px;margin:22px auto 26px}
+.liston img{width:100%;display:block}
+.liston span{position:absolute;inset:0 0 18% 0;display:grid;place-items:center;font:600 15px Montserrat,sans-serif;color:var(--ink);letter-spacing:.06em}
+.reloj{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.reloj div{background:#fff;border-radius:18px;padding:14px 4px 10px;box-shadow:0 8px 22px #2b4a6b14;border:1px solid #e3edf7}
+.reloj b{display:block;font:600 32px/1 "Cormorant Garamond",serif;color:var(--deep)}
+.reloj small{font:500 12px Montserrat,sans-serif;color:var(--soft)}
+.arco{margin:40px auto 0;width:82%;aspect-ratio:3/4;border-radius:999px 999px 24px 24px;overflow:hidden;border:6px solid #fff;box-shadow:0 14px 34px #2b4a6b26}
+.arco img{width:100%;height:100%;object-fit:cover;display:block}
+</style>
+<section class="cuenta">
+  <h2 class="rv">Falta muy poco para este día tan especial</h2>
+  <div class="reloj rv">
+    <div><b id="d">0</b><small>Días</small></div>
+    <div><b id="h">0</b><small>Horas</small></div>
+    <div><b id="m">0</b><small>Minutos</small></div>
+    <div><b id="s">0</b><small>Segundos</small></div>
+  </div>
+  <div class="arco rv"><img src="3.jpg" alt="Juan Manuel en el atrio de la parroquia"></div>
+</section>
+
+<style>
+.fecha{margin:0 auto 34px;max-width:360px;background:#ffffffd9;border-radius:28px;padding:26px 18px 24px;box-shadow:0 12px 30px #2b4a6b14;border:1px solid #e3edf7}
+.fecha .tit{font-family:"Great Vibes",cursive;font-size:36px;color:var(--gold);line-height:1;margin-bottom:12px}
+.fecha .mes{font:600 15px Montserrat,sans-serif;letter-spacing:.3em;color:var(--deep);text-transform:uppercase;padding-left:.3em}
+.fecha .fila{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:8px 0}
+.fecha .lado{font:500 13px Montserrat,sans-serif;color:var(--soft);letter-spacing:.12em;text-transform:uppercase;border-top:1px solid var(--sky);border-bottom:1px solid var(--sky);padding:8px 0}
+.fecha .dia{font:600 84px/1 "Cormorant Garamond",serif;color:var(--deep)}
+.fecha .anio{font:500 22px "Cormorant Garamond",serif;letter-spacing:.25em;color:var(--ink);padding-left:.25em}
+.fecha img{width:34px;display:block;margin:12px auto 0}
+.evento{background:#ffffffe6;border-radius:28px;padding:30px 22px 28px;margin-bottom:26px;box-shadow:0 12px 30px #2b4a6b14}
+.evento img{width:62%;max-width:220px;display:block;margin:-6px auto 6px}
+.evento h3{font-family:"Great Vibes",cursive;font-weight:400;font-size:38px;color:var(--gold);margin:0 0 6px;line-height:1.1}
+.evento .lug{font-weight:600;font-size:21px;margin:0}
+.evento .hora{font:600 15px Montserrat,sans-serif;color:var(--deep);margin:8px 0}
+.evento .dir{margin:0 0 18px;color:var(--soft);font-size:18px}
+</style>
+<section class="lugar">
+  <div class="fecha rv" aria-label="Fecha del evento">
+    <div class="tit">Guarda la fecha</div>
+    <div class="mes" id="f-mes"></div>
+    <div class="fila"><div class="lado" id="f-sem"></div><div class="dia" id="f-dia"></div><div class="lado" id="f-hora"></div></div>
+    <div class="anio" id="f-anio"></div>
+    <img src="cruz.webp" alt="">
+  </div>
+  <div class="evento rv">
+    <img src="iglesia.webp" alt="Ilustración de una iglesia">
+    <h3>Ceremonia religiosa</h3>
+    <p class="lug" id="c-lugar"></p>
+    <p class="hora" id="c-hora"></p>
+    <p class="dir" id="c-dir"></p>
+    <a class="btn" id="c-mapa" target="_blank" rel="noopener">📍 Ver ubicación en mapa</a>
+  </div>
+  <div class="evento rv">
+    <img src="libro.webp" alt="Ilustración de una biblia con velas">
+    <h3>Recepción</h3>
+    <p class="lug" id="r-lugar"></p>
+    <p class="hora" id="r-hora"></p>
+    <p class="dir" id="r-dir"></p>
+    <a class="btn" id="r-mapa" target="_blank" rel="noopener">📍 Ver ubicación en mapa</a>
+  </div>
+</section>
+
+<style>
+.galeria{padding:10px 0 40px}
+.carr{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 28px 14px;scrollbar-width:none}
+.carr::-webkit-scrollbar{display:none}
+.gnav{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:6px}
+.flecha{width:48px;height:48px;border-radius:50%;border:1px solid #c9dbec;background:#fff;color:var(--deep);font-size:24px;line-height:1;cursor:pointer;box-shadow:0 4px 14px #2b4a6b1a}
+.flecha:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.galeria .todas{margin-top:18px}
+#visor{position:fixed;inset:0;z-index:30;background:#f3f8fdf7;overflow-y:auto;display:none;padding:70px 20px 30px}
+#visor.on{display:block}
+#visor img{display:block;width:100%;max-width:440px;margin:0 auto 18px;border-radius:20px;border:5px solid #fff;box-shadow:0 10px 26px #2b4a6b22}
+#cerrar{position:fixed;top:14px;right:max(14px,calc(50% - 226px));z-index:31;width:48px;height:48px;border-radius:50%;border:0;background:var(--deep);color:#fff;font-size:22px;cursor:pointer}
+.carr img{flex:0 0 74%;aspect-ratio:3/4;object-fit:cover;border-radius:22px;scroll-snap-align:center;border:5px solid #fff;box-shadow:0 10px 26px #2b4a6b22}
+</style>
+<section class="galeria">
+  <div class="carr rv" id="carr">
+    <img src="1.jpg" alt="Juan Manuel sonriendo con su biblia">
+    <img src="4.jpg" alt="Juan Manuel bajo el arco de la parroquia">
+    <img src="5.jpg" alt="Juan Manuel en el atrio">
+  </div>
+  <div class="gnav">
+    <button class="flecha" id="ant" aria-label="Foto anterior">‹</button>
+    <button class="flecha" id="sig" aria-label="Foto siguiente">›</button>
+  </div>
+  <button class="btn todas" id="vertodas">Ver todas las fotos</button>
+</section>
+<div id="visor" role="dialog" aria-label="Todas las fotos">
+  <button id="cerrar" aria-label="Cerrar">✕</button>
+  <img src="2.jpg" alt="Juan Manuel"><img src="1.jpg" alt="Juan Manuel con su biblia"><img src="3.jpg" alt="Juan Manuel en el atrio"><img src="4.jpg" alt="Juan Manuel bajo el arco"><img src="5.jpg" alt="Juan Manuel en el atrio de la parroquia">
+</div>
+
+<style>
+.rsvp img.pal{width:150px;display:block;margin:0 auto 10px}
+.rsvp p{margin:0 auto 20px;max-width:30ch;font-size:20px}
+.rsvp label{display:block;font:500 14px Montserrat,sans-serif;color:var(--soft);margin-bottom:8px}
+.rsvp select{font:600 16px Montserrat,sans-serif;color:var(--ink);padding:10px 16px;min-height:46px;border-radius:14px;border:1px solid #c9dbec;background:#fff;margin-bottom:22px}
+.rsvp select:focus-visible{outline:3px solid var(--gold)}
+</style>
+<section class="rsvp">
+  <img class="pal rv" src="paloma.webp" alt="Paloma con listón azul">
+  <p class="rv">Tu presencia es el mejor regalo para mí en este día tan importante. Por favor, confirma tu asistencia antes del <b id="limite"></b>.</p>
+  <div class="rv">
+    <label for="personas">¿Cuántas personas asistirán?</label>
+    <select id="personas"></select><br>
+    <a class="btn wa" id="wa" target="_blank" rel="noopener">Confirmar asistencia por WhatsApp</a>
+  </div>
+</section>
+
+<style>
+.cierre{padding-bottom:40px}
+.cierre img{width:86%;max-width:340px;display:block;margin:0 auto}
+.cierre h2{font-size:44px;color:var(--deep);margin-top:16px}
+.cierre .firma{font-size:22px;margin-top:8px}
+.marca{font:500 11px Montserrat,sans-serif;color:var(--soft);opacity:.7;padding:10px 0 28px;text-align:center}
+</style>
+<section class="cierre">
+  <img class="rv" src="nino.webp" alt="Ilustración de un niño orando dentro de una corona de flores">
+  <h2 class="rv">¡Te esperamos con mucho cariño!</h2>
+  <div class="firma rv">Juan Manuel</div>
+</section>
+<div class="marca">Invitación digital · Miraa Events</div>
+
+</main>
+<audio id="aud" src="musica.mp3" loop preload="auto"></audio>
+
+<script>
+{
+// ===== Datos del evento =====
+const EV={
+  fecha:'2027-05-16T12:00:00',
+  ceremonia:{lugar:'Parroquia de San Pablo de las Salinas',hora:'12:00',dir:'San Pablo de las Salinas, Tultitlán, Estado de México'},
+  recepcion:{lugar:'Salón de eventos por confirmar',hora:'14:30',dir:'Dirección por confirmar'},
+  limite:'1 de mayo de 2027',
+  whatsapp:'' // número a 10 dígitos, ej. 5512345678
+};
+
+const $=i=>document.getElementById(i);
+const dias=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
+const meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const F=new Date(EV.fecha);
+$('f-mes').textContent=meses[F.getMonth()];$('f-sem').textContent=dias[F.getDay()];$('f-dia').textContent=F.getDate();$('f-hora').textContent=EV.ceremonia.hora+' hrs';$('f-anio').textContent=F.getFullYear();
+const mapa=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+for(const [k,o] of [['c',EV.ceremonia],['r',EV.recepcion]]){
+  $(k+'-lugar').textContent=o.lugar;
+  $(k+'-hora').textContent=o.hora+' hrs.';
+  $(k+'-dir').textContent=o.dir;
+  $(k+'-mapa').href=mapa(o.lugar+', '+o.dir);
+}
+$('limite').textContent=EV.limite;
+
+// Cuenta regresiva
+const tick=()=>{
+  let r=Math.max(0,F-new Date());
+  const v=[86400000,3600000,60000,1000].map(u=>{const n=Math.floor(r/u);r-=n*u;return n});
+  ['d','h','m','s'].forEach((id,i)=>$(id).textContent=i?String(v[i]).padStart(2,'0'):v[i]);
+};
+tick();setInterval(tick,1000);
+
+// WhatsApp
+const sel=$('personas');
+sel.innerHTML=Array.from({length:5},(_,i)=>`<option value="${i+1}">${i+1} ${i?'personas':'persona'}</option>`).join('');
+const wa=()=>{
+  const n=sel.value;
+  const msg=`¡Hola! Confirmo con mucho gusto mi asistencia a la Primera Comunión de Juan Manuel. Asistiremos ${n} ${n==1?'persona':'personas'}.`;
+  const num=EV.whatsapp?'52'+EV.whatsapp.replace(/\D/g,'').slice(-10):'';
+  $('wa').href=`https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+};
+sel.addEventListener('change',wa);wa();
+
+// Música
+const aud=$('aud'),flot=$('flot'),tocar=$('tocar');
+const pinta=()=>{const on=!aud.paused;flot.classList.toggle('on',on);flot.textContent=on?'♫':'♪';tocar.textContent=on?'❚❚ Pausar música':'♪ Toca aquí para escuchar'};
+const alterna=()=>{if(aud.paused)aud.play().catch(()=>{});else aud.pause()};
+aud.addEventListener('play',pinta);aud.addEventListener('pause',pinta);
+flot.addEventListener('click',alterna);tocar.addEventListener('click',alterna);
+aud.volume=.7;
+
+// Galería
+const carr=$('carr'),fotos=[...carr.querySelectorAll('img')];
+const actual=()=>{const c=carr.scrollLeft+carr.clientWidth/2;let k=0,b=1e9;fotos.forEach((f,i)=>{const d=Math.abs(f.offsetLeft+f.clientWidth/2-c);if(d<b){b=d;k=i}});return k};
+const ir=d=>{const i=(actual()+d+fotos.length)%fotos.length;carr.scrollTo({left:fotos[i].offsetLeft-(carr.clientWidth-fotos[i].clientWidth)/2,behavior:'smooth'})};
+$('ant').addEventListener('click',()=>ir(-1));$('sig').addEventListener('click',()=>ir(1));
+carr.tabIndex=0;carr.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')ir(-1);if(e.key==='ArrowRight')ir(1)});
+const visor=$('visor');
+$('vertodas').addEventListener('click',()=>{visor.classList.add('on');visor.scrollTop=0;document.body.style.overflow='hidden'});
+const cierra=()=>{visor.classList.remove('on');document.body.style.overflow=''};
+$('cerrar').addEventListener('click',cierra);addEventListener('keydown',e=>{if(e.key==='Escape')cierra()});
+
+// Aparición suave
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
